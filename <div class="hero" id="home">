@@ -44,6 +44,11 @@ footer{background:#222;color:white;text-align:center;padding:25px;line-height:1.
 </nav>
 
 <div class="hero" id="home">
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:15px; margin:25px auto;">
+  <img src="9845.jpg" alt="Driving School Car" style="width:100%; max-width:420px; height:250px; object-fit:cover; border-radius:18px;">
+  <img src="ಬೈಕ್.jpg" alt="Bike Training" style="width:100%; max-width:260px; height:250px; object-fit:cover; border-radius:18px;">
+  <img src="ಬೈಕ್%202.jpg" alt="Bike Training" style="width:100%; max-width:260px; height:250px; object-fit:cover; border-radius:18px;">
+</div>
 <h2>LEARN DRIVING WITH CONFIDENCE</h2>
 <p>Professional Two Wheeler & Four Wheeler Driving Training</p>
 <p>Learn Safe Driving. Drive With Confidence.</p>
